@@ -1,0 +1,19 @@
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Jupyter Notebook & Lab temporary files
+.ipynb_checkpoints/
+.virtual_documents/
+
+# LibreOffice lock files
+.~lock.*
+
+# Environment & OS files
+.env
+.DS_Store
+Thumbs.db
